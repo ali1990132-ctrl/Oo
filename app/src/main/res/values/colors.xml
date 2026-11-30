@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary blue brand palette -->
+    <color name="brand_blue_dark">#061A33</color>
+    <color name="brand_blue">#0B2A4A</color>
+    <color name="brand_blue_mid">#13406E</color>
+    <color name="brand_blue_light">#2E8EFF</color>
+    <color name="brand_cyan">#35D7E0</color>
+    <color name="brand_accent">#00C2FF</color>
+
+    <color name="surface">#0E2238</color>
+    <color name="surface_card">#132C46</color>
+    <color name="surface_card_alt">#173352</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9FB7D1</color>
+    <color name="text_hint">#5E7A96</color>
+
+    <color name="error">#FF5252</color>
+    <color name="success">#2ECC71</color>
+
+    <color name="black_overlay">#99000000</color>
+</resources>

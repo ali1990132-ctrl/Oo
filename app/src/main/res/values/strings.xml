@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A&amp;S TV</string>
+
+    <string name="login_host_hint">عنوان الهوست (مثال: http://example.com:8080)</string>
+    <string name="login_username_hint">اسم المستخدم</string>
+    <string name="login_password_hint">كلمة المرور</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="login_remember">تذكرني</string>
+    <string name="login_error_fields">الرجاء إدخال الهوست واسم المستخدم وكلمة المرور</string>
+    <string name="login_error_auth">بيانات الدخول غير صحيحة أو انتهى الاشتراك</string>
+    <string name="login_error_network">تعذر الاتصال بالسيرفر، تحقق من الهوست أو الإنترنت</string>
+    <string name="login_loading">جارِ التحقق…</string>
+
+    <string name="nav_live">مباشر</string>
+    <string name="nav_movies">أفلام</string>
+    <string name="nav_series">مسلسلات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_logout">تسجيل خروج</string>
+
+    <string name="settings_subscription_info">معلومات الاشتراك</string>
+    <string name="settings_expire_date">تاريخ الانتهاء</string>
+    <string name="settings_max_connections">عدد الاتصالات المسموحة</string>
+    <string name="settings_logout">تسجيل خروج</string>
+
+    <string name="search_hint">بحث…</string>
+    <string name="empty_list">لا يوجد محتوى</string>
+    <string name="loading">جارِ التحميل…</string>
+</resources>
