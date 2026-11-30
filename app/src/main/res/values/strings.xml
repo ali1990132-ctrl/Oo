@@ -12,7 +12,8 @@
     <string name="login_error_network">تعذر الاتصال بالسيرفر، تحقق من الهوست أو الإنترنت</string>
     <string name="login_loading">جارِ التحقق…</string>
 
-    <string name="nav_live">مباشر</string>
+    <string name="tab_home">الواجهة</string>
+    <string name="nav_live">بث مباشر</string>
     <string name="nav_movies">أفلام</string>
     <string name="nav_series">مسلسلات</string>
     <string name="nav_settings">الإعدادات</string>

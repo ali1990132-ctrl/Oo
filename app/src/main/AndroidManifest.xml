@@ -25,8 +25,6 @@
         </activity>
 
         <activity android:name=".ui.home.HomeActivity" android:exported="false" />
-        <activity android:name=".ui.list.CategoryActivity" android:exported="false" />
-        <activity android:name=".ui.list.ContentListActivity" android:exported="false" />
         <activity android:name=".ui.list.SeriesInfoActivity" android:exported="false" />
         <activity
             android:name=".ui.player.PlayerActivity"

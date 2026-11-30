@@ -3,139 +3,254 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/surface"
-    android:orientation="horizontal">
+    android:orientation="vertical">
 
-    <!-- Vertical side navigation: logo on top, then Live / Movies / Series, Settings pinned to bottom -->
+    <!-- Top bar: logo + section tabs + search, matching a standard top-tab IPTV layout -->
     <LinearLayout
-        android:layout_width="84dp"
-        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:background="@color/brand_blue_dark"
-        android:gravity="center_horizontal"
-        android:orientation="vertical"
-        android:paddingVertical="20dp">
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp">
 
         <ImageView
-            android:layout_width="48dp"
-            android:layout_height="48dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
             android:contentDescription="@string/app_name"
             android:src="@mipmap/ic_launcher" />
 
-        <LinearLayout
-            android:id="@+id/navLive"
-            style="@style/ASTV.SideMenuItem"
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tabHome"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
+            android:layout_marginStart="18dp"
             android:clickable="true"
             android:focusable="true"
-            android:orientation="vertical">
+            android:padding="6dp"
+            android:text="@string/tab_home"
+            android:textColor="@color/text_secondary"
+            android:textSize="15sp" />
 
-            <ImageView
-                android:id="@+id/iconLive"
-                android:layout_width="26dp"
-                android:layout_height="26dp"
-                android:layout_gravity="center_horizontal"
-                android:src="@drawable/ic_live" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:gravity="center"
-                android:text="@string/nav_live"
-                android:textColor="@color/text_secondary"
-                android:textSize="11sp" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:id="@+id/navMovies"
-            style="@style/ASTV.SideMenuItem"
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tabLive"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
             android:clickable="true"
             android:focusable="true"
-            android:orientation="vertical">
+            android:padding="6dp"
+            android:text="@string/nav_live"
+            android:textColor="@color/text_secondary"
+            android:textSize="15sp" />
 
-            <ImageView
-                android:id="@+id/iconMovies"
-                android:layout_width="26dp"
-                android:layout_height="26dp"
-                android:layout_gravity="center_horizontal"
-                android:src="@drawable/ic_movies" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:gravity="center"
-                android:text="@string/nav_movies"
-                android:textColor="@color/text_secondary"
-                android:textSize="11sp" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:id="@+id/navSeries"
-            style="@style/ASTV.SideMenuItem"
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tabMovies"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
             android:clickable="true"
             android:focusable="true"
-            android:orientation="vertical">
+            android:padding="6dp"
+            android:text="@string/nav_movies"
+            android:textColor="@color/text_secondary"
+            android:textSize="15sp" />
 
-            <ImageView
-                android:id="@+id/iconSeries"
-                android:layout_width="26dp"
-                android:layout_height="26dp"
-                android:layout_gravity="center_horizontal"
-                android:src="@drawable/ic_series" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:gravity="center"
-                android:text="@string/nav_series"
-                android:textColor="@color/text_secondary"
-                android:textSize="11sp" />
-        </LinearLayout>
+        <TextView
+            android:id="@+id/tabSeries"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="6dp"
+            android:text="@string/nav_series"
+            android:textColor="@color/brand_cyan"
+            android:textSize="15sp"
+            android:textStyle="bold" />
 
         <View
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
             android:layout_weight="1" />
 
-        <LinearLayout
-            android:id="@+id/navSettings"
-            style="@style/ASTV.SideMenuItem"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:clickable="true"
-            android:focusable="true"
-            android:orientation="vertical">
-
-            <ImageView
-                android:id="@+id/iconSettings"
-                android:layout_width="26dp"
-                android:layout_height="26dp"
-                android:layout_gravity="center_horizontal"
-                android:src="@drawable/ic_settings" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:gravity="center"
-                android:text="@string/nav_settings"
-                android:textColor="@color/text_secondary"
-                android:textSize="11sp" />
-        </LinearLayout>
+        <EditText
+            android:id="@+id/etSearch"
+            style="@style/ASTV.EditText"
+            android:layout_width="200dp"
+            android:layout_height="40dp"
+            android:hint="@string/search_hint"
+            android:paddingVertical="6dp"
+            android:singleLine="true"
+            android:textSize="13sp" />
     </LinearLayout>
 
-    <!-- Content area: swaps between category grids -->
+    <!-- Content: swapped between two-pane (sidebar+grid), three-pane (live), and dashboard -->
     <FrameLayout
-        android:id="@+id/contentFrame"
-        android:layout_width="0dp"
-        android:layout_height="match_parent"
-        android:layout_weight="1" />
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
 
+        <!-- Two-pane: category sidebar (with counts) + poster grid, used for Movies / Series -->
+        <LinearLayout
+            android:id="@+id/twoPane"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <FrameLayout
+                android:layout_width="230dp"
+                android:layout_height="match_parent"
+                android:background="@color/brand_blue">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvSidebar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvGrid"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:padding="8dp" />
+
+                <ProgressBar
+                    android:id="@+id/progressGrid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center" />
+
+                <TextView
+                    android:id="@+id/tvGridEmpty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/empty_list"
+                    android:textColor="@color/text_secondary"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Three-pane: groups + channel list + live preview, used for Live -->
+        <LinearLayout
+            android:id="@+id/threePane"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <FrameLayout
+                android:layout_width="190dp"
+                android:layout_height="match_parent"
+                android:background="@color/brand_blue">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvGroups"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="240dp"
+                android:layout_height="match_parent"
+                android:background="@color/surface_card">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvChannels"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+                <ProgressBar
+                    android:id="@+id/progressChannels"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#000000"
+                android:orientation="vertical">
+
+                <com.google.android.exoplayer2.ui.StyledPlayerView
+                    xmlns:app="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/livePreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    app:use_controller="true" />
+
+                <TextView
+                    android:id="@+id/tvLiveChannelName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/surface_card_alt"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Dashboard: subscription info + logout, shown for the "الواجهة" tab -->
+        <LinearLayout
+            android:id="@+id/dashboardPane"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/settings_subscription_info"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDashUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvDashExpire"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnDashLogout"
+                style="@style/ASTV.PrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:text="@string/settings_logout" />
+        </LinearLayout>
+    </FrameLayout>
 </LinearLayout>
